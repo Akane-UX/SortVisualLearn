@@ -396,7 +396,7 @@ export const SearchWorkspace: React.FC<SearchWorkspaceProps> = ({
                   <input
                     type="range"
                     min={6}
-                    max={28}
+                    max={32}
                     value={arraySize}
                     onChange={(e) => handleRegenerate(Number(e.target.value), isSortedData)}
                     aria-label="Jumlah data pencarian"

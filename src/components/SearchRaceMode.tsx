@@ -159,7 +159,7 @@ export const SearchRaceMode: React.FC = () => {
             <input
               type="range"
               min={6}
-              max={28}
+              max={32}
               value={arraySize}
               onChange={(e) => handleNewData(Number(e.target.value))}
               aria-label="Jumlah elemen array duel pencarian"

@@ -168,7 +168,7 @@ export const RaceMode: React.FC = () => {
             <input
               type="range"
               min={6}
-              max={28}
+              max={32}
               value={arraySize}
               onChange={(e) => handleNewData(preset, Number(e.target.value))}
               aria-label="Jumlah elemen array duel"

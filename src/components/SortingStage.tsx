@@ -244,7 +244,8 @@ export const SortingStage: React.FC<SortingStageProps> = ({
           {step.array.map((el, idx) => {
             const heightPct = Math.max(12, Math.round((el.value / maxVal) * 100));
             const appearance = getBarAppearance(idx);
-            const showNumber = step.array.length <= 28;
+            const showNumber = step.array.length <= 32;
+            const isDense = step.array.length > 24;
 
             // Merge Sort boundary box / divider styling per slot
             const ms = step.mergeSplit;
@@ -297,7 +298,11 @@ export const SortingStage: React.FC<SortingStageProps> = ({
                   }}
                 >
                   {showNumber && (
-                    <span className="font-mono text-[10px] sm:text-xs font-bold tabular-nums select-none">
+                    <span
+                      className={`font-mono font-bold tabular-nums select-none ${
+                        isDense ? 'text-[8px] sm:text-[9px]' : 'text-[10px] sm:text-xs'
+                      }`}
+                    >
                       {el.value}
                     </span>
                   )}
@@ -316,7 +321,7 @@ export const SortingStage: React.FC<SortingStageProps> = ({
                 key={`ptr-${el.id}`}
                 className="flex-1 max-w-[48px] flex flex-col items-center gap-0.5"
               >
-                {step.array.length <= 28 && (
+                {step.array.length <= 32 && (
                   <span className="font-mono text-[9px] text-[#9A9891] tabular-nums">
                     {idx}
                   </span>

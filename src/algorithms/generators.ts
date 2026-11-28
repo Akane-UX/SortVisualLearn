@@ -8,7 +8,7 @@ export function createArrayFromValues(values: number[]): ArrayElement[] {
 }
 
 export function generatePresetValues(preset: PresetType, size: number): number[] {
-  const clamped = Math.max(5, Math.min(28, size));
+  const clamped = Math.max(4, Math.min(32, size));
   if (preset === 'reversed') {
     return Array.from({ length: clamped }, (_, i) =>
       Math.round(12 + ((clamped - 1 - i) / Math.max(1, clamped - 1)) * 84)

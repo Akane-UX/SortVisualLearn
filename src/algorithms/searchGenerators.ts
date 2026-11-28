@@ -1,7 +1,7 @@
 import type { SearchAlgorithmId, SearchStep } from '../types/searching';
 
 export function generateSearchArray(size: number, sorted: boolean): number[] {
-  const clamped = Math.max(6, Math.min(20, size));
+  const clamped = Math.max(6, Math.min(32, size));
   const set = new Set<number>();
   while (set.size < clamped) {
     set.add(Math.floor(Math.random() * 88) + 10);
