@@ -5,7 +5,10 @@ export type AlgorithmId =
   | 'shell'
   | 'merge'
   | 'quick'
-  | 'heap';
+  | 'heap'
+  | 'tim'
+  | 'counting'
+  | 'radix';
 
 export type PresetType = 'random' | 'nearly-sorted' | 'reversed' | 'few-unique';
 

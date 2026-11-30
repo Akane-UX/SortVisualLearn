@@ -10,11 +10,11 @@ Seluruh materi, narasi langkah, dan antarmuka ditulis dalam bahasa Indonesia yan
 
 Di bagian header tersedia tombol switcher terpisah untuk berpindah antara topik **Sorting** dan **Searching**, masing-masing memiliki tiga mode: **Visualisasi & Materi**, **Duel Algoritma**, dan **Kuis Interaktif**.
 
-### 1. Sorting (7 Algoritma)
-Mencakup **Bubble Sort**, **Selection Sort**, **Insertion Sort**, **Shell Sort**, **Merge Sort**, **Quick Sort**, dan **Heap Sort**.
+### 1. Sorting (10 Algoritma)
+Mencakup **Bubble Sort**, **Selection Sort**, **Insertion Sort**, **Shell Sort**, **Merge Sort**, **Quick Sort**, **Heap Sort**, **Tim Sort**, **Counting Sort**, dan **Radix Sort**.
 - **Animasi pertukaran fisik (GSAP FLIP)**: Bar benar-benar meluncur bertukar tempat setelah dibandingkan, bukan berubah tinggi di tempat.
-- **Visualisasi lompatan jarak (Gap) di Shell Sort & Divide/Merge di Merge Sort**: Pada Shell Sort terlihat pasangan elemen berjarak `gap` yang dibandingkan dan meluncur bertukar tempat; pada Merge Sort rentang kiri dan kanan dibatasi kotak warna berbeda dengan garis pemisah saat dipecah, lalu menyatu saat digabungkan kembali.
-- **Data fleksibel**: Bisa pakai preset (*Acak*, *Hampir Urut*, *Terbalik*, *Banyak Kembar*), atur jumlah data (6–22), atau masukkan angka sendiri (4–24 angka antara 5–100).
+- **Visualisasi khusus fase algoritma**: Pada Shell Sort terlihat pasangan elemen berjarak `gap`; pada Merge Sort dan Tim Sort rentang kiri/kanan dibatasi kotak warna berbeda saat dipecah/digabungkan; pada Counting Sort dan Radix Sort terlihat penyusunan non-perbandingan (`0 comparisons`) berbasis tabel frekuensi dan ember digit (0–9).
+- **Data fleksibel**: Bisa pakai preset (*Acak*, *Hampir Urut*, *Terbalik*, *Banyak Kembar*), atur jumlah data (6–32), atau masukkan angka sendiri (4–24 angka antara 5–100).
 
 ### 2. Searching (6 Algoritma)
 Mencakup **Linear Search**, **Binary Search**, **Jump Search**, **Interpolation Search**, **Exponential Search**, dan **Ternary Search**.
@@ -86,7 +86,7 @@ npm run preview
 ```text
 src/
 ├── algorithms/
-│   ├── generators.ts            # Generator langkah untuk 7 algoritma sorting
+│   ├── generators.ts            # Generator langkah untuk 10 algoritma sorting
 │   └── searchGenerators.ts      # Generator langkah untuk 6 algoritma searching
 ├── components/
 │   ├── AlgorithmSelector.tsx    # Pemilih algoritma sorting
